@@ -1,21 +1,37 @@
-# C# Object-Oriented Programming (OOP) 
-## Overview
-This repository contains a comprehensive, progressively built C# project. It demonstrates the practical implementation of core Object-Oriented Programming (OOP) concepts. The project was developed as a single cohesive solution, evolving day by day to integrate advanced C# features.
+# C# Object Oriented Programming
 
-## Key Concepts Applied
-*   **Encapsulation:** Proper use of access modifiers, properties (`{ get; set; }`), and constructor chaining.
-*   **Inheritance & Polymorphism:** Creating a class hierarchy (`Shape`, `Line`, `Rectangle`, `Circle`) with `virtual` and `override` methods.
-*   **Composition:** Building complex objects from simpler ones (e.g., `Picture` HAS-A `Shape`).
-*   **Operator Overloading:** Customizing operators (`+`, `==`) for custom classes like `Fraction` and `Point3D`.
-*   **Type Casting Operators:** Implementing `implicit` and `explicit` conversion operators for seamless type safety and data manipulation.
+A console project that practices the core ideas of OOP in C#. It was built step by step as one solution, with each class adding a new concept.
 
-## Project Structure (Classes)
-*   `Point3D`: A 3-dimensional point class focusing on operator overloading and constructor chaining.
-*   `Fraction`: A mathematical fraction class handling arithmetic operations and custom implicit/explicit casting.
-*   `Shape` (Base Class): Defines common properties and abstract/virtual behaviors for geometric shapes.
-*   `Line`, `Rectangle`, `Circle`: Derived classes implementing specific behaviors.
-*   `Picture`: A container class managing a collection of shapes, demonstrating composition and array processing.
+## Concepts Covered
 
-## Technologies Used
-*   C#
-*   .NET
+- Encapsulation: properties, access modifiers and constructor chaining
+- Inheritance and polymorphism: `virtual`, `abstract` and `override`
+- Composition: `Picture` holds a collection of shapes
+- Operator overloading: `+`, `==` and `!=`
+- Type conversion: `implicit` and `explicit` operators
+
+## Classes
+
+| Class | What it shows |
+| --- | --- |
+| `Point3D` | Constructor chaining, `==` and `!=`, distance calculation |
+| `Fraction` | `+` operator, implicit conversion from int, explicit conversion to double |
+| `Point2d` | Simple 2D point used by the shapes |
+| `Shape` | Abstract base class with `calcArea()` |
+| `Line` | Length between two points |
+| `Rectangle` | Area from two corner points |
+| `Square` | Inherits from `Rectangle` |
+| `Circle` | Area from a center and radius |
+| `Picture` | Collection of shapes |
+
+## Getting Started
+
+Requires the .NET 8 SDK.
+
+```bash
+git clone https://github.com/IbrahimS369/CSharp-OOP.git
+cd CSharp-OOP
+dotnet run
+```
+
+`Program.cs` has the demo code for each class. Uncomment a block to try it.
